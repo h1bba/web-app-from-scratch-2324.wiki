@@ -41,18 +41,26 @@ Na een beetje brainstormen met mijn team kwamen we op het idee om het thema kaar
 ![Team schets 1](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/7eb32e04-74ae-4024-bfc1-67ea1a61e003)
 ![Team schets 2](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/484ca9d9-16ea-4f49-ad8b-9c1386166ba8)
 
-
-
-
-
-
-![afbeelding](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/8d149633-f766-4cad-abc8-0a1621324049)
-
-## Team opdracht bedenken
-
+Dit was het idee eerst, later hebben we dit weer veranderd.
 
 # Dag 3 (woensdag)
-## UX design & start HTML
+## start HTML
+Woensdag heb ik de structuur gemaakt en een begin aan de HTML
+
+![afbeelding](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/bf32de18-78b0-4882-be62-da26dfe5ab93)
+
+Ik heb op woensdag ook een les gevolgd van Bas,
+In deze les legde hij uit hoe je een NodeJS server kan opzetten, OAuth kan connecten, de spotify API gebruiken en hoe je het kan uploaden op render.com.
+
+Ik kreeg ook een schets mee van Marten nadat ik vroeg hoe de logica er uithoort te zien.
+Voorheen hadden wij alles in een NodeJS project gedumpt en was alle front & back end in dezelfde repo, dit keer verwachtten de docenten om de NodeJS server echt alleen als back end voor de data te gebruiken.
+
+![NodeJS](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/db359bb6-f27b-4535-bcea-ea867bb8a1ca)
+
+Er werd vertelt dat een NodeJS server niet verplicht is, we hadden samen met de team het idee om onze spotify playlist op de team site te weergeven. Toen was mijn Individuele UX design nog dit:
+
+![spotify sketch](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/fa9f70e2-57ad-4076-94d1-76c18237fe92)
+
 
 # Dag 4 (donderdag)
 ## Research API
