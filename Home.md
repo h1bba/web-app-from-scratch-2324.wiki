@@ -25,11 +25,29 @@ Ook moet er voor de individuele website gebruik gemaakt worden van API, moet de 
 
 ![requirements](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/28ff1e30-3829-4808-97f3-86140d2297a1)
 
-
-
-
 # Dag 2 (dinsdag)
 ## Schets & concept
+
+### Individueel
+Na een gesprek met Bas voeren kwam ik er achter dat dit een goede moment was om een portfolio site te bouwen voor mijzelf.
+Nu had ik al een gedeelte voordat de minor begon gemaakt, maar heb ik het ontwerp responsive moeten maken en wat content moeten veranderen zodat het aan de eisen voldoet.
+
+![Figma](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/7a6ca68e-fc4e-40e6-834f-df4a0ee61a46)
+Mijn Figma project: https://www.figma.com/file/jXD7koEUqo92O5C1Ivl2W9/Hibba?type=design&node-id=0%3A1&mode=design&t=Gf98nHslRtCEP3FF-1
+
+### Team
+Na een beetje brainstormen met mijn team kwamen we op het idee om het thema kaarten te kiezen, het idee was dat ieder zn eigen kaart kreeg en als je er over hovert of klikt, dat de kaart omdraait en je nieuwe data ziet.
+
+![Team schets 1](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/7eb32e04-74ae-4024-bfc1-67ea1a61e003)
+![Team schets 2](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/484ca9d9-16ea-4f49-ad8b-9c1386166ba8)
+
+
+
+
+
+
+![afbeelding](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/8d149633-f766-4cad-abc8-0a1621324049)
+
 ## Team opdracht bedenken
 
 
