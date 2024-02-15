@@ -10,7 +10,7 @@ Op deze dag kregen we een introductie en moesten we de repo van Bas forken.
 
 ![Ufuk](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/08df3321-3bd3-4a1c-b3bd-b2255c47c591)
 ![Ali](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/f3381127-f4a7-4ca6-b205-3e4174b69556)
-![Niels]https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/6d5213e6-b994-4228-a93b-fab5b0aa15f7)
+![Niels](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/6d5213e6-b994-4228-a93b-fab5b0aa15f7)
 ![Fayaaz](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/d015b011-bed7-47ac-af54-aa8417ae0474)
 ![Sena](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/7291c62e-7ed8-4d9a-915a-94fd4a9e2afc)
 
@@ -55,3 +55,5 @@ Op deze dag kregen we een introductie en moesten we de repo van Bas forken.
 ## Documentatie
 # Dag 9 (donderdag)
 ## Documentatie
+
+# Bronnen
