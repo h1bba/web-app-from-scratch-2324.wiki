@@ -10,7 +10,6 @@ Een beetje dit idee dus:
 
 ## Team vorming
 Na deze opdracht moesten we teams vormen, ik heb er voor gekozen om met Ali, Sena Nur, Fayaaz en Niels een groep te vormen.
-Op deze dag kregen we een introductie en moesten we de repo van Bas forken.
 
 ![Ufuk](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/08df3321-3bd3-4a1c-b3bd-b2255c47c591)
 ![Ali](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/f3381127-f4a7-4ca6-b205-3e4174b69556)
@@ -20,6 +19,8 @@ Op deze dag kregen we een introductie en moesten we de repo van Bas forken.
 
 
 ## Opdracht uitleg
+De opdracht werd uitgelegd met de benodigdheden en deadline data.
+We moeten een Individuele site maken en een Team site, de Team site moet data gefetched krijgen vanuit de individuele site data.
 
 
 # Dag 2 (dinsdag)
