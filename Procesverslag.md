@@ -224,6 +224,10 @@ Hier heb ik voor het eerst echt `grid-column: span X` leren gebruiken en ook ver
 
 ![grid sketch](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/31d852bf-b527-4250-9378-3ed1678c8385)
 
+Grid applied:
+![grid realisatie](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/2c6aa05c-1334-4e34-b839-5b238523f943)
+
+
 Ook heeft Sanne mij wijzer gemaakt en een probleem die ik vaak tegenkwam gefixt, namelijk als ik een padding op de navbar plaats, dat hij niet evendik is met procenten als bijvoorbeeld een section. Dit kan dus met `box-sizing: border-box`worden gefixt, dan telt hij de padding mee.
 
 ![border-box sketch](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/efb1f120-3e9e-4525-890a-a7f8fbf2da08)
