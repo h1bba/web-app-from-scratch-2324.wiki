@@ -137,16 +137,54 @@ of
 Hiermee kunnen we bepalen dat als een element bijvoorbeeld 100px van de bodem af is, dat de animatie wordt aangeroepen. Ook kunnen we met de range-end dus animaties ook manipuleren om eerder klaar te zijn, bijvoorbeeld op 50% van het schermhoogte.
 
 Ik heb dit gebruikt voor de section reveal animatie.
+
 ![CSS keyframe animation](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/a420a160-4d9b-4955-a2ed-1eba061d1046)
 
+![CSS view animation](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/44515990-b91b-4d78-8a61-776edd5ce263)
 
-
+Wat ook wel interessant is is dat we de `linear` attribute gebruiken, bij scroll-driven animations kan een `ease` heel erg met de snelheid van de animatie spelen, dit kan rare vertoningen veroorzaken als een gebruiker bijvoorbeeld te snel scrollt en dan heel langzaam.
 
 ## PokeAPI
+Sanne vertelde mij doe lekker gek, en ik kwam plots een Pokemon API tegen, ik kwam er achter dat de PokeAPI geen private key heeft en publiek gebruikt kan worden, perfect, NodeJS geen back end dus.
+Het idee was om een kleine pokedex widget te maken op mijn site die dus externe data kan ophalen van een API.
+Na een beetje research te doen en deze tutorial te volgen kwam ik op dit resultaat:
+https://www.youtube.com/watch?v=T-VQUKeSU1w&t=1413s
+
+![fetchen](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/fea1a72c-f8d7-4ba2-a82d-bbdcdcae0fe4)
+
+![Zoeken](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/10e15989-6b4d-47fe-8613-94d3015e7a7b)
+
+![display](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/2b7609e7-8e67-466c-aa60-401e9fb98121)
+
 
 # Dag 6 (maandag)
 ## Connect Form
+
+In het ontwerp zit een contact/connect form en die moest ik dus gaan nabouwen.
+Ik heb deze template van W3 schools gepakt als inspiratiebron: https://www.w3schools.com/howto/howto_css_contact_form.asp
+
+In de forms zit een dropdown menu, om deze een placeholder te geven moest ik een extra optie toevoegen die `disabled` is.
+Wat ook nieuw was is dat ik de textarea en option voor het eerst ging stylen.
+
+Zo heb ik dit als resultaat:
+
+![form](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/bce70244-d6b1-438c-b00c-04238a3d87dc)
+
+
 ## Styling changes
+Zo zag de site uit zonder de gradient backdrops
+
+![styling missing](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/c20332f5-dd83-4719-a7f4-114102733862)
+
+Om deze gradients toe te voegen heb ik gekozen voor een div, deze div's zet ik in de sectie onderin en ik geef de sectie de attribute `overflow: hidden` zodat de gradients een soort clipping-mask effect hebben.
+
+![gradient CSS](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/967d404a-9eab-4ab8-9a17-747d4fa075e0)
+![gradient HTML](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/de951992-c386-4518-b8f2-b65fb880cc4d)
+
+zo ziet de site er dus uit met de background gradients:
+
+![added gradients](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/827da1be-4be8-402e-a18c-4598ff4f9b8c)
+
 
 # Dag 7 (dinsdag)
 ## Responsivity (hamburger)
