@@ -188,13 +188,51 @@ zo ziet de site er dus uit met de background gradients:
 
 # Dag 7 (dinsdag)
 ## Responsivity (hamburger)
+Ik ging vandaag te werk aan een hamburger menu, nu heb ik het kunnen fixen met een class `.active` toe te voegen:
+
+![Hamburger menu](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/2bae92b0-41d8-4824-a775-ab2dd037208f)
+
+![afbeelding](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/c50aa2e8-fa73-4815-9065-a4e5d24bbbf5)
+
+Verder is er ook een media-query gebruikt om het hamburger icoontje op minimaal: 1024px width te verbergen
+
+![afbeelding](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/1b867720-514e-448e-a889-b31b59c6f5c8)
+
 ## Team Data structuur veranderen
+
+Ik ging vandaag te werk met de team website, we hebben samen met mijn groepje iedereen dezelfde json data laten invullen:
+
+![data.json](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/54f02e49-28e6-41aa-8e39-bd5bd9a18b47)
+
 ## PokeAPI verbetering
+
+![afbeelding](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/8a2b8835-2330-44ec-882a-b7018eab00d2)
+![afbeelding](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/609cbab7-b1ff-47ea-a066-bfa516b89ba2)
+
+
+De Data heeft een iets betere styling, de data kwam ook aan in decimeters.
+Ik heb dit simpelweg in de string een 0 toegevoegd en de woorden cm:
+Hetzelfde geld voor gewicht maar dan met 2x 0 er achter te voegen en als unit gram te schrijven.
+
+![pokemon verbetering](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/03ab8b9e-b7da-44a8-a9d2-c68b6340346a)
+
 
 # Dag 8 (woensdag)
 ## Responsivity
-## Documentatie
-# Dag 9 (donderdag)
-## Documentatie
+Ik heb aan Sanne advies gevraagd over of ik flex of grid moet gebruiken voor mijn styling realisatie, hij vertelde mij dat mijn mockup simpelweg te doen was met grid. We hebben samen een schetsje gemaakt en de logica uitgetekend.
+Hier heb ik voor het eerst echt `grid-column: span X` leren gebruiken en ook verticaal simpel kunnen stylen met `grid-row: span X`. Voorheen deed ik dit altijd met Flex en flex grow, grid was veel simpeler.
+
+Ook heeft Sanne mij wijzer gemaakt en een probleem die ik vaak tegenkwam gefixt, namelijk als ik een padding op de navbar plaats, dat hij niet evendik is met procenten als bijvoorbeeld een section. Dit kan dus met `box-sizing: border-box`worden gefixt, dan telt hij de padding mee.
+
+Verder heb ik de website responsive gemaakt met wat media queries.
+
+# Reflectie
+Ik ben zeker wat comfortabeler geworden met het fetchen van API's. Ook vond ik het leuk om het design te maken en te realiseren, het geeft je tijdens de webrealisatie echt een diepere kijk in hoe dingen gemaakt worden. In Figma gebruikte ik bijvoorbeeld Clipping masks voor de gradients drops, voor web heb ik de logica anders moeten benaderen en de section een overflow:hidden moeten geven. Ook had ik weer eventjes NodeJS aangeraakt en ben ik een stuk meer up-to-date door de gastlessen en self-research.
 
 # Bronnen
+Quotable: https://docs.quotable.io/docs/api/ZG9jOjQ2NDA2-introduction
+PokeAPI V2: https://www.youtube.com/watch?v=T-VQUKeSU1w&t=1413s
+W3schools form: https://www.w3schools.com/html/html_forms.asp
+Scroll-driven animation: https://www.youtube.com/watch?v=UmzFk68Bwdk&t=1442s
+Placeholder in select: https://www.w3docs.com/snippets/css/how-to-create-a-placeholder-for-an-html5-select-box-by-using-only-html-and-css.html#:~:text=Select%20box%20with%20a%20placeholder,-Choose%20a%20drink&text=First%2C%20you%20need%20to%20create,is%20like%20a%20placeholder%20field
+
