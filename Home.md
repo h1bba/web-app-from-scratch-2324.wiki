@@ -3,6 +3,10 @@ Procesverslag
 # Dag 1 (maandag)
 ## Introductie
 Maandag was de introductie dag van de minor. Tijdens de eerste 10 minuten kwam er een uitdaging van de docenten naar voren. Iedereen moest in een rij staan en er werden 3 personen, waarvan ik 1 was, gevraagd of we de namen van iedereen op alfabetische volgorde konden sorteren.
+Een beetje dit idee dus:
+
+![Sorting](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/ff659857-f428-4c8b-a430-7334b93683b2)
+
 
 ## Team vorming
 Na deze opdracht moesten we teams vormen, ik heb er voor gekozen om met Ali, Sena Nur, Fayaaz en Niels een groep te vormen.
