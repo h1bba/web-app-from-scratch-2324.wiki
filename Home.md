@@ -9,7 +9,7 @@ Een beetje dit idee dus:
 
 
 ## Team vorming
-Na deze opdracht moesten we teams vormen, ik heb er voor gekozen om met Ali, Sena Nur, Fayaaz en Niels een groep te vormen.
+Na deze opdracht moesten we teams vormen, ik heb er voor gekozen om met **Ali**, **Sena Nur**, **Fayaaz **en **Niels** een groep te vormen.
 
 ![Ufuk](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/08df3321-3bd3-4a1c-b3bd-b2255c47c591)
 ![Ali](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/f3381127-f4a7-4ca6-b205-3e4174b69556)
@@ -20,7 +20,12 @@ Na deze opdracht moesten we teams vormen, ik heb er voor gekozen om met Ali, Sen
 
 ## Opdracht uitleg
 De opdracht werd uitgelegd met de benodigdheden en deadline data.
-We moeten een Individuele site maken en een Team site, de Team site moet data gefetched krijgen vanuit de individuele site data.
+We moeten een **Individuele **site maken en een **Team **site, de Team site moet data gefetched krijgen vanuit de individuele site data.
+Ook moet er voor de individuele website gebruik gemaakt worden van API, moet de site responsive en moet het gedocumenteerd worden, ook wordt er gelet op semantisch coderen.
+
+![requirements](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/28ff1e30-3829-4808-97f3-86140d2297a1)
+
+
 
 
 # Dag 2 (dinsdag)
