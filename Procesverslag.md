@@ -233,10 +233,13 @@ Verder heb ik de website responsive gemaakt met wat media queries.
 # Reflectie
 Ik ben zeker wat comfortabeler geworden met het fetchen van API's. Ook vond ik het leuk om het design te maken en te realiseren, het geeft je tijdens de webrealisatie echt een diepere kijk in hoe dingen gemaakt worden. In Figma gebruikte ik bijvoorbeeld Clipping masks voor de gradients drops, voor web heb ik de logica anders moeten benaderen en de section een overflow:hidden moeten geven. Ook had ik weer eventjes NodeJS aangeraakt en ben ik een stuk meer up-to-date door de gastlessen en self-research.
 
+![ufuk approves](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/2d4f3739-adaf-4231-9da4-4712419d2cba)
+Ufuk Approves 👍 
+
 # Bronnen
-Quotable: https://docs.quotable.io/docs/api/ZG9jOjQ2NDA2-introduction
-PokeAPI V2: https://www.youtube.com/watch?v=T-VQUKeSU1w&t=1413s
-W3schools form: https://www.w3schools.com/html/html_forms.asp
-Scroll-driven animation: https://www.youtube.com/watch?v=UmzFk68Bwdk&t=1442s
-Placeholder in select: https://www.w3docs.com/snippets/css/how-to-create-a-placeholder-for-an-html5-select-box-by-using-only-html-and-css.html#:~:text=Select%20box%20with%20a%20placeholder,-Choose%20a%20drink&text=First%2C%20you%20need%20to%20create,is%20like%20a%20placeholder%20field
+* Quotable: https://docs.quotable.io/docs/api/ZG9jOjQ2NDA2-introduction
+* PokeAPI V2: https://www.youtube.com/watch?v=T-VQUKeSU1w&t=1413s
+* W3schools form: https://www.w3schools.com/html/html_forms.asp
+* Scroll-driven animation: https://www.youtube.com/watch?v=UmzFk68Bwdk&t=1442s
+* Placeholder in select: https://www.w3docs.com/snippets/css/how-to-create-a-placeholder-for-an-html5-select-box-by-using-only-html-and-css.html#:~:text=Select%20box%20with%20a%20placeholder,-Choose%20a%20drink&text=First%2C%20you%20need%20to%20create,is%20like%20a%20placeholder%20field
 
