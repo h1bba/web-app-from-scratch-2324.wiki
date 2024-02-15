@@ -13,6 +13,7 @@ Op deze dag kregen we een introductie en moesten we de repo van Bas forken.
 
 # Dag 2 (dinsdag)
 ## Schets & concept
+## Team opdracht bedenken
 
 
 # Dag 3 (woensdag)
@@ -21,6 +22,8 @@ Op deze dag kregen we een introductie en moesten we de repo van Bas forken.
 # Dag 4 (donderdag)
 ## Research API
 ## Data fetching lokale JSON
+
+## Duizendpoot section
 ## Tools Section
 
 
@@ -29,12 +32,19 @@ Op deze dag kregen we een introductie en moesten we de repo van Bas forken.
 
 
 # Dag 5 (vrijdag)
-## 
+## Scroll view animation
 
 # Dag 6 (maandag)
+## Connect Form
+## Styling changes
+
 # Dag 7 (dinsdag)
-## Responsivity
+## Responsivity (hamburger)
+## Team Data structuur veranderen
+## PokeAPI verbetering
 
 # Dag 8 (woensdag)
 ## Responsivity
+## Documentatie
 # Dag 9 (donderdag)
+## Documentatie
