@@ -1,5 +1,3 @@
-Procesverslag
-
 # Dag 1 (maandag)
 ## Introductie
 Maandag was de introductie dag van de minor. Tijdens de eerste 10 minuten kwam er een uitdaging van de docenten naar voren. Iedereen moest in een rij staan en er werden 3 personen, waarvan ik 1 was, gevraagd of we de namen van iedereen op alfabetische volgorde konden sorteren.
@@ -231,6 +229,10 @@ Grid applied:
 Ook heeft Sanne mij wijzer gemaakt en een probleem die ik vaak tegenkwam gefixt, namelijk als ik een padding op de navbar plaats, dat hij niet evendik is met procenten als bijvoorbeeld een section. Dit kan dus met `box-sizing: border-box`worden gefixt, dan telt hij de padding mee.
 
 ![border-box sketch](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/efb1f120-3e9e-4525-890a-a7f8fbf2da08)
+
+![showing error](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/12d72765-bd3e-4412-a94e-e7392e5e365e)
+![showing fix](https://github.com/h1bba/web-app-from-scratch-2324/assets/60386159/803e8bfc-1a3b-42be-a976-71fb6add6b64)
+
 
 Verder heb ik de website responsive gemaakt met wat media queries.
 
